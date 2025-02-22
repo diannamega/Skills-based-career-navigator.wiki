@@ -53,15 +53,15 @@ The code expects the input data to be in CSV format stored in a specific directo
 3. After inputting your soft skills (e.g., communication, teamwork), the system will calculate and display the top career recommendations based on those skills.
 4. the output will look like this:
 
-Recommended Careers:
+`Recommended Careers:`
 
-> +-------------------+-------+----------------------+
-> | Occupation        | Code  | Avg. Skills Covered  |
-> +-------------------+-------+----------------------+
-> | Software Engineer | 001   | 0.85                 |
-> | Data Scientist    | 002   | 0.78                 |
-> | Product Manager   | 003   | 0.72                 |
-> +-------------------+-------+----------------------+
+`> +-------------------+-------+----------------------+`
+`> | Occupation        | Code  | Avg. Skills Covered  |`
+`> +-------------------+-------+----------------------+`
+`> | Software Engineer | 001   | 0.85                 |`
+`> | Data Scientist    | 002   | 0.78                 |`
+`> | Product Manager   | 003   | 0.72                 |`
+`> +-------------------+-------+----------------------+`
 
 
 ## Error Handling
