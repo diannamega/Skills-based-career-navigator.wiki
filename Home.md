@@ -55,13 +55,13 @@ The code expects the input data to be in CSV format stored in a specific directo
 
 Recommended Careers:
 
-+-------------------+-------+----------------------+
-| Occupation        | Code  | Avg. Skills Covered  |
-+-------------------+-------+----------------------+
-| Software Engineer | 001   | 0.85                 |
-| Data Scientist    | 002   | 0.78                 |
-| Product Manager   | 003   | 0.72                 |
-+-------------------+-------+----------------------+
+> +-------------------+-------+----------------------+
+> | Occupation        | Code  | Avg. Skills Covered  |
+> +-------------------+-------+----------------------+
+> | Software Engineer | 001   | 0.85                 |
+> | Data Scientist    | 002   | 0.78                 |
+> | Product Manager   | 003   | 0.72                 |
+> +-------------------+-------+----------------------+
 
 
 ## Error Handling
